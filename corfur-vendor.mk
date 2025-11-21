@@ -1421,7 +1421,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.ims.factory-V2.0-java \
     vendor.qti.ims.rcssip-V1.0-java \
     vendor.qti.ims.rcsuce-V1.0-java \
-    manifest_android.hardware.drm@1.3-service.widevine \
     manifest_vendor.dolby.media.c2@1.0-service \
     manifest_vendor.qti.diag.hal.service \
     manifest_vendor.qti.hardware.servicetracker@1.2-service \
